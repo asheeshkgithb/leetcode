@@ -8,6 +8,7 @@ https://leetcode.com/progress/
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/asheeshkgithb/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/asheeshkgithb/leetcode/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0189-rotate-array](https://github.com/asheeshkgithb/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/asheeshkgithb/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
@@ -57,6 +58,7 @@ https://leetcode.com/progress/
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/asheeshkgithb/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/asheeshkgithb/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/asheeshkgithb/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0229-majority-element-ii/) | Medium |
@@ -264,6 +266,7 @@ https://leetcode.com/progress/
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -363,6 +366,7 @@ https://leetcode.com/progress/
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/asheeshkgithb/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/asheeshkgithb/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/asheeshkgithb/leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
