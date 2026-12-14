@@ -329,6 +329,7 @@ https://leetcode.com/progress/
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/asheeshkgithb/leetcode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -383,6 +384,7 @@ https://leetcode.com/progress/
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/asheeshkgithb/leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0061-rotate-list](https://github.com/asheeshkgithb/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/asheeshkgithb/leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0086-partition-list](https://github.com/asheeshkgithb/leetcode/tree/main/0086-partition-list/) | Medium |
@@ -399,4 +401,16 @@ https://leetcode.com/progress/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/asheeshkgithb/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Tournament Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 <!---LeetCode Topics End-->
