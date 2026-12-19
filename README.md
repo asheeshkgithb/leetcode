@@ -42,6 +42,7 @@ https://leetcode.com/progress/
 | [0038-count-and-say](https://github.com/asheeshkgithb/leetcode/tree/main/0038-count-and-say/) | Medium |
 | [0058-length-of-last-word](https://github.com/asheeshkgithb/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/asheeshkgithb/leetcode/tree/main/0067-add-binary/) | Easy |
+| [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/asheeshkgithb/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/asheeshkgithb/leetcode/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/asheeshkgithb/leetcode/tree/main/0171-excel-sheet-column-number/) | Easy |
@@ -110,6 +111,7 @@ https://leetcode.com/progress/
 | [0066-plus-one](https://github.com/asheeshkgithb/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/asheeshkgithb/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/asheeshkgithb/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0162-find-peak-element](https://github.com/asheeshkgithb/leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0179-largest-number](https://github.com/asheeshkgithb/leetcode/tree/main/0179-largest-number/) | Medium |
@@ -280,6 +282,7 @@ https://leetcode.com/progress/
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/asheeshkgithb/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/asheeshkgithb/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/asheeshkgithb/leetcode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/asheeshkgithb/leetcode/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -353,6 +356,7 @@ https://leetcode.com/progress/
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/asheeshkgithb/leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -417,4 +421,8 @@ https://leetcode.com/progress/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
 <!---LeetCode Topics End-->
