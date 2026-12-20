@@ -352,11 +352,13 @@ https://leetcode.com/progress/
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0112-path-sum](https://github.com/asheeshkgithb/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/asheeshkgithb/leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
+| [0112-path-sum](https://github.com/asheeshkgithb/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/asheeshkgithb/leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -365,6 +367,7 @@ https://leetcode.com/progress/
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0112-path-sum](https://github.com/asheeshkgithb/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/asheeshkgithb/leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -425,4 +428,8 @@ https://leetcode.com/progress/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/asheeshkgithb/leetcode/tree/main/0079-word-search/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0112-path-sum](https://github.com/asheeshkgithb/leetcode/tree/main/0112-path-sum/) | Easy |
 <!---LeetCode Topics End-->
