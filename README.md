@@ -16,6 +16,7 @@ https://leetcode.com/progress/
 | [0125-valid-palindrome](https://github.com/asheeshkgithb/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/asheeshkgithb/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0189-rotate-array](https://github.com/asheeshkgithb/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
@@ -87,6 +88,7 @@ https://leetcode.com/progress/
 | ------- | ------- |
 | [0015-3sum](https://github.com/asheeshkgithb/leetcode/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/asheeshkgithb/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0179-largest-number](https://github.com/asheeshkgithb/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0217-contains-duplicate](https://github.com/asheeshkgithb/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0229-majority-element-ii/) | Medium |
@@ -407,6 +409,7 @@ https://leetcode.com/progress/
 | [0092-reverse-linked-list-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/asheeshkgithb/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/asheeshkgithb/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/asheeshkgithb/leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
@@ -422,10 +425,12 @@ https://leetcode.com/progress/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 ## Tournament Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
