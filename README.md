@@ -15,6 +15,7 @@ https://leetcode.com/progress/
 | [0086-partition-list](https://github.com/asheeshkgithb/leetcode/tree/main/0086-partition-list/) | Medium |
 | [0125-valid-palindrome](https://github.com/asheeshkgithb/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/asheeshkgithb/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -71,6 +72,7 @@ https://leetcode.com/progress/
 | [0013-roman-to-integer](https://github.com/asheeshkgithb/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/asheeshkgithb/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/asheeshkgithb/leetcode/tree/main/0217-contains-duplicate/) | Easy |
@@ -295,6 +297,7 @@ https://leetcode.com/progress/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0202-happy-number](https://github.com/asheeshkgithb/leetcode/tree/main/0202-happy-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -408,6 +411,7 @@ https://leetcode.com/progress/
 | [0086-partition-list](https://github.com/asheeshkgithb/leetcode/tree/main/0086-partition-list/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/asheeshkgithb/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/asheeshkgithb/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/asheeshkgithb/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0148-sort-list](https://github.com/asheeshkgithb/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/asheeshkgithb/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
